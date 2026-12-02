@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<title>LAPROGA — Game Library</title>
+<style>
+:root{--bg:#090b12;--panel:#141a29;--line:#293249;--text:#f4f6ff;--muted:#9aa4bb;--purple:#a78bfa}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#29204c,transparent 48%),var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
+header{height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,5vw,70px);border-bottom:1px solid #ffffff15;background:#090b12dd;position:sticky;top:0}
+.logo{font-weight:950;letter-spacing:3px;color:white;text-decoration:none;font-size:22px}.logo span{color:var(--purple)}nav{display:flex;gap:20px}nav a{color:var(--muted);text-decoration:none;font-size:14px}nav a:hover{color:white}
+main{width:min(1100px,92%);margin:auto}.hero{text-align:center;padding:65px 0 35px}.eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--purple);font-weight:800}h1{font-size:clamp(38px,7vw,66px);margin:14px 0;letter-spacing:-2px}.hero p{color:var(--muted);max-width:570px;margin:auto;line-height:1.6}
+.note{margin:20px auto 0;padding:12px 15px;border:1px solid #6551a4;border-radius:12px;background:#8b5cf617;color:#d8ccff;font-size:13px;max-width:700px}
+.tools{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin:25px 0}.tools input{flex:1;min-width:220px;padding:13px 15px;border-radius:11px;border:1px solid var(--line);background:var(--panel);color:white;font:inherit;outline:none}.filters{display:flex;gap:8px;flex-wrap:wrap}.filters button{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 13px;border-radius:30px;cursor:pointer}.filters button.active,.filters button:hover{border-color:var(--purple);color:#e6ddff;background:#8b5cf622}
+h2{font-size:21px;margin:30px 0 15px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:65px}.card{border:1px solid var(--line);background:linear-gradient(145deg,#171e30,#101522);border-radius:16px;padding:18px;display:flex;flex-direction:column;min-height:205px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#8b5cf6}.emoji{font-size:38px}.card h3{margin:12px 0 6px;font-size:18px}.card p{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 15px;flex:1}.bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}.tag{font-size:11px;color:#c4b5fd;background:#8b5cf622;border-radius:20px;padding:5px 9px}.play{background:#8b5cf6;color:white;text-decoration:none;font-size:13px;font-weight:800;padding:9px 13px;border-radius:9px}.play:hover{background:#7546df}.empty{display:none;color:var(--muted);text-align:center;padding:35px;grid-column:1/-1}footer{border-top:1px solid #ffffff15;color:#7f89a0;text-align:center;padding:24px;font-size:12px}
+@media(max-width:750px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:500px){.grid{grid-template-columns:1fr}header{padding:0 15px}nav{gap:12px}nav a{font-size:12px}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="index.html">LA<span>PROGA</span></a><nav><a href="index.html">Home</a><a href="games.html">Game Library</a><a href="https://github.com/laproga/Laproga" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">The game library</div><h1>PLAY MORE <span style="color:#a78bfa">GAMES</span></h1><p>Play games that already exist on the web. Choose a game below to open its official game page.</p><div class="note">These games are hosted by their original creators, not by LAPROGA. They open in a new tab, so your progress and settings are handled by that game’s website.</div></section>
+<div class="tools"><input id="search" type="search" placeholder="Search the game library..." aria-label="Search games"><div class="filters"><button class="active" data-filter="all">All</button><button data-filter="arcade">Arcade</button><button data-filter="puzzle">Puzzle</button><button data-filter="classic">Classic</button></div></div>
+<h2>Existing browser games</h2>
+<section class="grid" id="grid">
+<article class="card" data-name="Cookie Clicker" data-category="arcade"><div class="emoji">🍪</div><h3>Cookie Clicker</h3><p>Click cookies, unlock upgrades, and build a huge cookie empire.</p><div class="bottom"><span class="tag">ARCADE</span><a class="play" href="https://orteil.dashnet.org/cookieclicker/" target="_blank" rel="noopener noreferrer">Play game ↗</a></div></article>
+<article class="card" data-name="2048" data-category="puzzle"><div class="emoji">🔢</div><h3>2048</h3><p>Slide matching number tiles together to reach the 2048 tile.</p><div class="bottom"><span class="tag">PUZZLE</span><a class="play" href="https://play2048.co/" target="_blank" rel="noopener noreferrer">Play game ↗</a></div></article>
+<article class="card" data-name="Slither io" data-category="arcade"><div class="emoji">🐍</div><h3>Slither.io</h3><p>Grow your snake, collect glowing orbs, and avoid other players.</p><div class="bottom"><span class="tag">ARCADE</span><a class="play" href="https://slither.io/" target="_blank" rel="noopener noreferrer">Play game ↗</a></div></article>
+<article class="card" data-name="Agar io" data-category="arcade"><div class="emoji">🟣</div><h3>Agar.io</h3><p>Control a cell, collect mass, and try to grow bigger.</p><div class="bottom"><span class="tag">ARCADE</span><a class="play" href="https://agar.io/" target="_blank" rel="noopener noreferrer">Play game ↗</a></div></article>
+<article class="card" data-name="Tetris" data-category="classic"><div class="emoji">🧱</div><h3>Tetris</h3><p>Fit falling blocks together and clear lines in this classic puzzle game.</p><div class="bottom"><span class="tag">CLASSIC</span><a class="play" href="https://tetris.com/play-tetris" target="_blank" rel="noopener noreferrer">Play game ↗</a></div></article>
+<article class="card" data-name="Chess" data-category="classic"><div class="emoji">♟️</div><h3>Chess</h3><p>Play chess in your browser against a computer or another player.</p><div class="bottom"><span class="tag">CLASSIC</span><a class="play" href="https://www.chess.com/play" target="_blank" rel="noopener noreferrer">Play game ↗</a></div></article>
+<div class="empty" id="empty">No games match your search.</div>
+</section>
+</main>
+<footer>© <span id="year"></span> LAPROGA · External games belong to their respective creators.</footer>
+<script>
+const cards=[...document.querySelectorAll('.card')],search=document.getElementById('search'),filters=[...document.querySelectorAll('.filters button')];let active='all';
+function filter(){const q=search.value.trim().toLowerCase();let count=0;cards.forEach(card=>{const ok=card.dataset.name.toLowerCase().includes(q)&&(active==='all'||card.dataset.category===active);card.style.display=ok?'':'none';if(ok)count++});document.getElementById('empty').style.display=count?'none':'block'}
+search.addEventListener('input',filter);filters.forEach(btn=>btn.addEventListener('click',()=>{active=btn.dataset.filter;filters.forEach(b=>b.classList.toggle('active',b===btn));filter()}));document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
